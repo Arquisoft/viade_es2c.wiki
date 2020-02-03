@@ -1,14 +1,14 @@
-#3rd February 2020:
+# 3rd February 2020:
 
-###Attendance 
+### Attendance 
 
-*Elmer José Cortez Sanjínez 
-*Jaime López Montero 
-*Diego Santor Neila 
-*Iván Álvarez López 
-*Ana María García Sánchez 
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santor Neila 
+* Iván Álvarez López 
+* Ana María García Sánchez 
 
-###Summary 
+### Summary 
 
 We first agreed on writting our documentation, issues and commits in English because our professor used that language in the documentation he gave us at the begining. 
 
