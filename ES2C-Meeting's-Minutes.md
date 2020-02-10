@@ -18,4 +18,40 @@ After that, we decided that we are going to show our doubts, problems, work dist
 
 We created differents branches from the develop’s branch too. We called them _“frontend”_, _“backend”_ and _“documentation”_ so we could structure our project and we can create our personal branches from them (depending on the work we are doing) in the future. 
 
-And finally, we created different kanban’s boards, one for each new branch created during this meeting, and we added our first issue (it is about writing our names in our _“Readme”_ file). 
+And finally, we created different kanban’s boards, one for each new branch created during this meeting, and we added our first issue (it is about writing our names in our _“Readme”_ file).
+
+# 10th February 2020:
+
+### Attendance 
+
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santos Neila 
+* Iván Álvarez López 
+* Ana María García Sánchez 
+
+### Summary 
+
+At first, we have accorded the repart of the distinct parts of documentation. Iván and Diego are the responsables of "Introduction and goals", Ana will take care of "Constraints" and Elmer and Jaime will "Context and scope". These parts will be made in different branches that will start from documentation:
+- feature_arc42_01introduction
+- feature_arc42_02contsraints
+- feature_arc42_03context
+
+The next point has been to clarify the characteristics of the application and the different libraries that we will use to simplify development- The characteristics are these:
+- The system will be based on a decentralized architecture where data storage is separated from the app.
+- Users can store their routes in their own pods.
+- Users can view the routes stored on a map.
+- The app will allow a user to share pictures, videos or information about a route with other friends.
+- A user can get notifications when some friend shares a route with him.
+- Users can have groups of friends with whom they may want to share a route
+- It should be possible to view routes loaded by users that are using a different app, so interoperability with other route management systems should be taken into account.
+- Ease of use by non-technical people.
+- Responsiveness of the application.
+- Online independence: no central control of data.
+- Security and privacy: no vulnerability points.
+- Aesthetics and friendliness of the application.
+- Originality of the solution.
+- Usability of technical documentation.
+- Interoperability with similar Solid apps.
+
+In order to solve possible style problems, we are going to use bootstrap and we are going to investigate the differences between React and React Native because we want offer support to mobile devices.
