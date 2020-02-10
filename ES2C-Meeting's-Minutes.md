@@ -4,7 +4,7 @@
 
 * Elmer José Cortez Sanjínez 
 * Jaime López Montero 
-* Diego Santor Neila 
+* Diego Santos Neila 
 * Iván Álvarez López 
 * Ana María García Sánchez 
 
