@@ -32,12 +32,12 @@ And finally, we created different kanban’s boards, one for each new branch cre
 
 ### Summary 
 
-At first, we have accorded the repart of the distinct parts of documentation. Iván and Diego are the responsables of "Introduction and goals", Ana will take care of "Constraints" and Elmer and Jaime will "Context and scope". These parts will be made in different branches that will start from documentation:
+At first, we have accorded the distribution of the distinct parts of documentation. Iván and Diego are the responsables of "Introduction and goals", Ana will take care of "Constraints" and Elmer and Jaime will "Context and scope". These parts will be made in different branches that will start from documentation:
 - feature_arc42_01introduction
 - feature_arc42_02contsraints
 - feature_arc42_03context
 
-The next point has been to clarify the characteristics of the application and the different libraries that we will use to simplify development- The characteristics are these:
+The next point has been to clarify the characteristics of the application and the different libraries that we will use to simplify development- The characteristics are the following:
 - The system will be based on a decentralized architecture where data storage is separated from the app.
 - Users can store their routes in their own pods.
 - Users can view the routes stored on a map.
