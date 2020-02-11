@@ -32,7 +32,7 @@ And finally, we created different kanban’s boards, one for each new branch cre
 
 ### Summary 
 
-At first, we have accorded the distribution of the distinct parts of documentation. Iván and Diego are the responsibles of "Introduction and goals", Ana will take care of "Constraints" and Elmer and Jaime will "Context and scope". These parts will be made in different branches that will start from documentation:
+At first, we have accorded the distribution of the distinct parts of documentation. Iván and Diego are the responsibles of "Introduction and goals", Ana will take care of "Constraints" and Elmer and Jaime will do "Context and scope". These parts will be made in different branches that will start from documentation:
 - feature_arc42_01introduction
 - feature_arc42_02contsraints
 - feature_arc42_03context
