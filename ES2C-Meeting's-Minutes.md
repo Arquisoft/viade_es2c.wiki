@@ -55,3 +55,27 @@ The next point has been to clarify the characteristics of the application and th
 - Interoperability with similar Solid apps.
 
 In order to solve possible style problems, we are going to use bootstrap and we are going to investigate the differences between React and React Native because we want offer support to mobile devices.
+
+# 17th February 2020:
+
+### Attendance 
+
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santos Neila 
+* Iván Álvarez López 
+* Ana María García Sánchez 
+
+### Summary 
+First, we have distributed the documentation as follows:
+- Solution strategy: Ana.
+- Building Block View: Iván y Diego.
+- Runtime View: Jaime y Elmer.
+Each of the remaining points will be distributed among each of the members:
+- Deployment View: Elmer.
+- Cross-cutting Concepts: 
+- Desing decisions: Jaime.
+- Quality Requirements:
+- Risks and Tecnical debts:
+Secondly, we have commented on the libraries and documentation found on React, Solid ...
+
