@@ -75,7 +75,7 @@ Each of the remaining points will be distributed among each of the members:
 - Deployment View: Elmer.
 - Cross-cutting Concepts: 
 - Desing decisions: Jaime.
-- Quality Requirements:
+- Quality Requirements: Diego.
 - Risks and Tecnical debts:
 Secondly, we have commented on the libraries and documentation found on React, Solid ...
 
