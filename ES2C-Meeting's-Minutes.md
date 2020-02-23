@@ -78,5 +78,6 @@ Each of the remaining points will be distributed among each of the members:
 - Desing decisions: Jaime.
 - Quality Requirements: Diego.
 - Risks and Tecnical debts: Ana.
+
 Secondly, we have commented on the libraries and documentation found on React, Solid ...
 
