@@ -71,11 +71,12 @@ First, we have distributed the documentation as follows:
 - Solution strategy: Ana.
 - Building Block View: Iván y Diego.
 - Runtime View: Jaime y Elmer.
+
 Each of the remaining points will be distributed among each of the members:
 - Deployment View: Elmer.
-- Cross-cutting Concepts: 
+- Cross-cutting Concepts: Iván.
 - Desing decisions: Jaime.
 - Quality Requirements: Diego.
-- Risks and Tecnical debts:
+- Risks and Tecnical debts: Ana.
 Secondly, we have commented on the libraries and documentation found on React, Solid ...
 
