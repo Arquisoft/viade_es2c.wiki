@@ -1,3 +1,17 @@
+# 9th March 2020:
+### Attendance
+* Elmer José Cortez Sanjínez
+* Jaime López Montero
+* Diego Santos Neila
+* Iván Álvarez López
+* Ana María García Sánchez
+### Summary
+We already have a login page and the most part of the routes' logic, so we distributed the other parts that we want to have for the next deadline (it's in a week).
+
+So we dediced that we will have the logic for save and load the information in the POD's (but we will use files instead of POD's for the demo), create a list of friends and maybe try to do the logic to be able to share images, routes, etc and finish the basics of the routes' logic.
+
+We are going to try to stay as simple as possible so we can deliver a good demo and have a good base to create a well-made app.
+
 # 3rd February 2020:
 
 ### Attendance 
