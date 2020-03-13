@@ -42,6 +42,6 @@ This is the current logo of Viade. We wanted to make the last version more moder
 
 ![CurrentLogoOfViade](https://user-images.githubusercontent.com/49797815/76653516-19614d00-6569-11ea-8dd1-9720ba0715ad.png)
 
-And this is the actual banner that you can see in the Readme.md of the master branch:
+And this is the current banner that you can see in the Readme.md of the master branch:
 
 ![CurrentBanner](https://user-images.githubusercontent.com/49797815/76653623-54638080-6569-11ea-8eac-b0209fd53a59.png)
