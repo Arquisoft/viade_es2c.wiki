@@ -10,13 +10,13 @@
 
 ### Summary 
 
-We first agreed on writting our documentation, issues and commits in English because our professor used that language in the documentation he gave us at the begining. 
+We first agreed on writing our documentation, issues and commits in English because our professor used that language in the documentation he gave us at the beginning. 
 
 Then, we observed our initial project so we could begin with the organization and implementation ideas. 
 
 After that, we decided that we are going to show our doubts, problems, work distribution and information searching by using issues and we are going to use the kanban’s functionality available in our git repository so we could be more organized and show our work. 
 
-We created differents branches from the develop’s branch too. We called them _“frontend”_, _“backend”_ and _“documentation”_ so we could structure our project and we can create our personal branches from them (depending on the work we are doing) in the future. 
+We created different branches from the develop’s branch too. We called them _“frontend”_, _“backend”_ and _“documentation”_ so we could structure our project and we can create our personal branches from them (depending on the work we are doing) in the future. 
 
 And finally, we created different kanban’s boards, one for each new branch created during this meeting, and we added our first issue (it is about writing our names in our _“Readme”_ file).
 
@@ -32,7 +32,7 @@ And finally, we created different kanban’s boards, one for each new branch cre
 
 ### Summary 
 
-At first, we have commented on the different information obtained on React and Solid and we have accorded the distribution of the distinct parts of documentation. Iván and Diego are the responsibles of "Introduction and goals", Ana will take care of "Constraints" and Elmer and Jaime will carry out "Context and scope". These parts will be made in different branches that will start from documentation:
+At first, we have commented on the different information obtained on React and Solid and we have accorded the distribution of the distinct parts of the documentation. Iván and Diego are the responsible of "Introduction and goals", Ana will take care of "Constraints" and Elmer and Jaime will carry out "Context and scope". These parts will be made in different branches that will start from the documentation:
 - feature_arc42_01introduction
 - feature_arc42_02contsraints
 - feature_arc42_03context
@@ -54,7 +54,7 @@ The next point has been to clarify the characteristics of the application and th
 - Usability of technical documentation.
 - Interoperability with similar Solid apps.
 
-In order to solve possible style problems, we are going to use bootstrap and we are going to investigate the differences between React and React Native because we want offer support to mobile devices.
+In order to solve possible style problems, we are going to use bootstrap and we are going to investigate the differences between React and React Native because we want to offer support to mobile devices.
 
 # 17th February 2020:
 
@@ -75,9 +75,9 @@ First, we have distributed the documentation as follows:
 Each of the remaining points will be distributed among each of the members:
 - Deployment View: Elmer.
 - Cross-cutting Concepts: Iván.
-- Desing decisions: Jaime.
+- Design decisions: Jaime.
 - Quality Requirements: Diego.
-- Risks and Tecnical debts: Ana.
+- Risks and Technical debts: Ana.
 
 Secondly, we have commented on the libraries and documentation found on React, Solid ...
 
@@ -91,6 +91,36 @@ Secondly, we have commented on the libraries and documentation found on React, S
 ### Summary
 We already have a login page and the most part of the routes' logic, so we distributed the other parts that we want to have for the next deadline (it's in a week).
 
-So we dediced that we will have the logic for save and load the information in the POD's (but we will use files instead of POD's for the demo), create a list of friends and maybe try to do the logic to be able to share images, routes, etc and finish the basics of the routes' logic.
+So we decided that we will have the logic for save and load the information in the POD's (but we will use files instead of POD's for the demo), create a list of friends and maybe try to do the logic to be able to share images, routes, etc and finish the basics of the routes' logic.
 
 We are going to try to stay as simple as possible so we can deliver a good demo and have a good base to create a well-made app.
+
+# 16th March 2020:
+
+### Attendance 
+
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santos Neila 
+* Ana María García Sánchez 
+
+### Summary 
+
+Today we presented our first demo and saw the things that needed more time and work. In general, we are happy with our work because we are a few people right now and our demo is going in the direction that we wanted.
+
+We decided to distribute the work for the future weeks:
+
+* Fix gh-pages
+* Fix codecov
+* Create a specific page for every route
+* Improve the creation of the route
+* Fix the RDF
+* take the routes from the PODs
+* Learn about gpx
+* Do more tests
+* Fix internationalization
+* See how to connect the route's data and the views
+* Delete the extra code
+* Fix the friend's list
+
+And at the same time, we want to update the documentation and continue having meetings.
