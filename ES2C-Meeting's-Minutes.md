@@ -124,3 +124,36 @@ We decided to distribute the work for the future weeks:
 * Fix the friend's list
 
 And at the same time, we want to update the documentation and continue having meetings.
+
+# 23th March 2020:
+
+### Attendance 
+
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santos Neila 
+* Ana María García Sánchez 
+
+### Summary 
+
+After the revision, we talked about our work. We have fixed some important issues and learned how to fix the rest of the problems that we were having, so we expect to have all the basic functionality done by the next meeting and start to improve some parts and add extra requirements.
+
+This is the list of the work we have done from the list of the previous meeting:
+
+* Fix gh-pages
+* Fix codecov
+* Fix the RDF
+* take the routes from the PODs (But we still need to improve this)
+* See how to connect the route's data and the views
+
+So for the next meeting, we want to:
+
+*Improve the I/O functionality
+*Try to get all the routes from a folder
+*Try to fix internationalization
+*Build a global array of routes
+*Pass parameters by url
+*Charge the routes using the parameters
+* Fix the friend's list
+*Fix some links in the login page
+*Learn about tests
