@@ -148,12 +148,45 @@ This is the list of the work we have done from the list of the previous meeting:
 
 So for the next meeting, we want to:
 
-*Improve the I/O functionality
-*Try to get all the routes from a folder
-*Try to fix internationalization
-*Build a global array of routes
-*Pass parameters by url
-*Charge the routes using the parameters
+* Improve the I/O functionality
+* Try to get all the routes from a folder
+* Try to fix internationalization
+* Build a global array of routes
+* Pass parameters by url
+* Charge the routes using the parameters
 * Fix the friend's list
-*Fix some links in the login page
-*Learn about tests
+* Fix some links in the login page
+* Learn about tests
+
+# 30th March 2020:
+
+### Attendance 
+
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santos Neila 
+* Ana María García Sánchez 
+
+### Summary 
+
+In this meeting we tried to fix some error and talked a little about our work. Now we have some parsers on the project, fixed the turtle's format so the POD can recognize it and treat it how it should be treated. Apart from that, this is the list of the work we have done from the previous meeting:
+
+* Try to get all the routes from a folder
+* Build a global array of routes
+* Pass parameters by url
+* Charge the routes using the parameters
+* Quit some excess of code 
+
+So for the next meeting, we want to:
+
+* Improve the I/O functionality
+* Try to fix internationalization
+* Fix the friend's list
+* Fix some links in the login page
+* Learn about tests
+* Build some tests
+* Try to use LDFlex
+* Fix some problems about asynchronous methods
+* More parsers
+* Some documentation
+* Quit mode excess of code 
