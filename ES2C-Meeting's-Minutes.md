@@ -236,3 +236,4 @@ We want to do:
 * Create a popup with the list of friends that the user can share a route with
 * Delete the routes delay so it goes faster
 * Write more descriptive errors
+* Force Viade to ask the user for permissions in every log in
