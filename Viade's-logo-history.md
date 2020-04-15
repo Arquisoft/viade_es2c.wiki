@@ -33,15 +33,21 @@ We decided that we wanted a simple logo, something modern and easy to recognize,
 
 ![SeventhProtoypeOfTheLogo](https://user-images.githubusercontent.com/49797815/76653071-45300300-6568-11ea-999c-bfd83888b5d4.jpeg)
 
-And we also used a banner for the Readme.md with that logo:
+And we also created some banners for the Readme.md with that logo:
 
 ![FirstBanner](https://user-images.githubusercontent.com/49797815/76653456-ffc00580-6568-11ea-9d08-24c5605737ff.png)
-## Current logo
 
+## Current logo
 This is the current logo of Viade. We wanted to make the last version more modern and web alike:
 
 ![CurrentLogoOfViade](https://user-images.githubusercontent.com/49797815/76653516-19614d00-6569-11ea-8dd1-9720ba0715ad.png)
 
-And this is the current banner that you can see in the Readme.md of the master branch:
+And we created a banner with that logo too:
 
-![CurrentBanner](https://user-images.githubusercontent.com/49797815/76653623-54638080-6569-11ea-8eac-b0209fd53a59.png)
+![SecondBanner](https://user-images.githubusercontent.com/49797815/76653623-54638080-6569-11ea-8eac-b0209fd53a59.png)
+
+## Current Banner 
+
+But this is the current banner that you can see in the Readme.md of the master branch:
+
+![CurrentBanner](https://user-images.githubusercontent.com/49797815/79112818-c228e500-7d7f-11ea-9b79-e1489e63d1de.png)
