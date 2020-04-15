@@ -50,7 +50,7 @@ The next point has been to clarify the characteristics of the application and th
 - Online independence: no central control of data.
 - Security and privacy: no vulnerability points.
 - Aesthetics and friendliness of the application.
-- Originality of the solution.
+- The originality of the solution.
 - Usability of technical documentation.
 - Interoperability with similar Solid apps.
 
@@ -152,7 +152,7 @@ So for the next meeting, we want to:
 * Try to get all the routes from a folder
 * Try to fix internationalization
 * Build a global array of routes
-* Pass parameters by url
+* Pass parameters by URL
 * Charge the routes using the parameters
 * Fix the friend's list
 * Fix some links in the login page
@@ -169,11 +169,11 @@ So for the next meeting, we want to:
 
 ### Summary 
 
-In this meeting we tried to fix some error and talked a little about our work. Now we have some parsers on the project, fixed the turtle's format so the POD can recognize it and treat it how it should be treated. Apart from that, this is the list of the work we have done from the previous meeting:
+In this meeting, we tried to fix some errors and talked a little about our work. Now we have some parsers on the project, fixed the turtle's format so the POD can recognize it and treat it how it should be treated. Apart from that, this is the list of the work we have done from the previous meeting:
 
 * Try to get all the routes from a folder
 * Build a global array of routes
-* Pass parameters by url
+* Pass parameters by URL
 * Charge the routes using the parameters
 * Quit some excess of code 
 
@@ -190,3 +190,49 @@ So for the next meeting, we want to:
 * More parsers
 * Some documentation
 * Quit mode excess of code 
+
+# 13th April 2020:
+
+### Attendance 
+
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santos Neila 
+* Ana María García Sánchez 
+
+### Summary 
+
+In this meeting, we talked about our revision and the things we wanted to improve and add to Viade for the final deadline. Here you can see what we did from the last meeting and what we want to do for the final deadline:
+We did:
+
+* Quit some excess of code 
+* Improve the I/O functionality (some parts)
+* Try to fix internationalization
+* Fix the friend's list
+* Fix some links in the login page
+* Learn about tests
+* Build some tests
+* Fix some problems about asynchronous methods
+* More parsers
+* Some documentation
+
+We want to do:
+
+* Improve the I/O functionality (The rest)
+* Quit some buttons from the notifications that create errors
+* More parsers
+* Some documentation
+* Quit mode excess of code
+* Add comments
+* Comment the code
+* Create groups of friends
+* Improve the interface
+* Add security
+* Improve the friends' page
+* More options to upload routes from outside
+* Let the user choose where he want to store routes
+* Let the user write a link to a route in his POD
+* Separate the user's routes from the ones that his friends shared with him
+* Create a popup with the list of friends that the user can share a route with
+* Delete the routes delay so it goes faster
+* Write more descriptive errors
