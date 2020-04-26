@@ -237,3 +237,41 @@ We want to do:
 * Delete the routes delay so it goes faster
 * Write more descriptive errors
 * Force Viade to ask the user for permissions in every log in
+
+# 20th April 2020:
+
+### Attendance 
+
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santos Neila 
+* Ana María García Sánchez 
+
+
+### Summary 
+
+In this meeting, we talked about our work progress and talked about some improvements. Here you can see what we did from the last meeting and what we want to do for the final deadline:
+We did:
+
+* Improve the I/O functionality (The rest)
+* Quit some buttons from the notifications that create errors
+* More parsers
+* Improve the friends' page
+
+We want to do:
+
+* Some documentation
+* Quit mode excess of code
+* Add comments
+* Comment the code
+* Create groups of friends
+* Improve the interface
+* Add security
+* Improve the friends' page
+* More options to upload routes from outside
+* Separate the user's routes from the ones that his friends shared with him
+* Create a popup with the list of friends that the user can share a route with
+* Delete the routes delay so it goes faster
+* Write more descriptive errors
+* Force Viade to ask the user for permissions in every log in
+
