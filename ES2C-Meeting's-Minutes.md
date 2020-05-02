@@ -275,3 +275,46 @@ We want to do:
 * Write more descriptive errors
 * Force Viade to ask the user for permissions in every log in
 
+# 27th April 2020:
+
+### Attendance 
+
+* Elmer José Cortez Sanjínez 
+* Jaime López Montero 
+* Diego Santos Neila 
+* Ana María García Sánchez 
+
+
+### Summary 
+
+In this meeting, we talked about our work progress and talked about the last things we are gonna do in the project. We don't have much time left so we won't be able to accomplish all our objectives, so we will do the last necessary things and prepare our presentation.
+We did:
+
+* Quit mode excess of code
+* Add comments
+* Improve the interface
+* Improve the friends' page
+* More options to upload routes from outside
+* Create a popup with the list of friends that the user can share a route with
+* Separate the user's routes from the ones that his friends shared with him ( with the name of the author)
+
+We want to do:
+
+* Some documentation
+* Create groups of friends
+* Improve the interface
+* Add security
+* Improve the friends' page
+* Create a popup with the list of friends that the user can share a route with
+* Create a presentation
+
+
+We won't do:
+
+* Comment the code
+* Write more descriptive errors
+* Delete the routes delay so it goes faster
+* Force Viade to ask the user for permissions in every log in
+
+
+
